@@ -1,0 +1,12 @@
+{
+  "id": "ticker-tape",
+  "category": "ticker",
+  "title": "Ticker, crossed tapes",
+  "description": "One or two tilted tapes of words separated by little drawn marks that scroll sideways forever, speed up and change direction with page scrolling, and slow down under the pointer. Full width.",
+  "tags": ["marquee", "ticker", "playful", "scroll", "full-bleed"],
+  "niches": ["*"],
+  "isPageTop": false,
+  "uses": { "ui": [], "animation": ["useGsap"] },
+  "references": [],
+  "features": ["gsap"]
+}

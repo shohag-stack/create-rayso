@@ -1,0 +1,7 @@
+{
+  "items": ["Skills", "Leadership", "Mentors", "Paid work", "Confidence", "Community", "Big ideas"],
+  "secondItems": ["Ask for the raise", "Pitch the idea", "Take the seat", "Bring a friend"],
+  "mark": "star",
+  "layout": "crossed",
+  "speed": "normal"
+}

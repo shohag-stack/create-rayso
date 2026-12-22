@@ -1,0 +1,10 @@
+{
+  "dark, no high five": {
+    "highFive": null,
+    "tint": "dark",
+    "ctas": [
+      { "_type": "cta", "label": "Become a mentor", "style": "primary", "showArrow": true, "link": { "_type": "link", "kind": "url", "url": "/contact" } },
+      { "_type": "cta", "label": "Partner with us", "style": "secondary", "link": { "_type": "link", "kind": "url", "url": "/contact" } }
+    ]
+  }
+}

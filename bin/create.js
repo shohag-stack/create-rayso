@@ -92,7 +92,7 @@ async function createFromNiche(nicheId, folder) {
   }
   if (opts.theme) niche = { ...niche, theme: opts.theme };
   const themeIds = (await fs.readdir(path.join(LIBRARY_DIR, 'themes'))).map((f) => f.replace(/\.json$/, ''));
-  const problems = nicheErrors(niche, sections, themeIds);
+  const problems = nicheErrors(niche, sections, themeIds, documents);
   if (problems.length) fail(`The ${nicheId} niche has problems:\n` + problems.map((e) => `  - ${e}`).join('\n'));
 
   const name = opts.name ?? folder ?? `${nicheId}-template`;
@@ -108,6 +108,7 @@ async function createFromNiche(nicheId, folder) {
       targetDir,
       sections: used,
       documents,
+      documentSeeds: niche.documents,
       theme: await loadTheme(niche.theme),
       siteName: niche.siteName,
       navbar: niche.navbar,

@@ -1,0 +1,15 @@
+{
+  "eyebrow": "Your move",
+  "heading": "The group chat is\nwaiting for you.",
+  "body": "Join a free open evening, meet the crew and see if Sorella is your kind of noisy. Bring a friend, obviously.",
+  "ctas": [
+    { "_type": "cta", "label": "Join an open evening", "style": "light", "showArrow": true, "link": { "_type": "link", "kind": "url", "url": "/contact" } }
+  ],
+  "highFive": {
+    "label": "Send a high five",
+    "replies": ["Ouch, strong one!", "Again! Again!", "Okay, you're hired.", "That one went viral.", "Our hands are tingling."],
+    "startCount": 12480,
+    "countLabel": "high fives and counting"
+  },
+  "tint": "accent"
+}

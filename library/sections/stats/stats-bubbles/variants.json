@@ -1,0 +1,12 @@
+{
+  "four, no quote, tinted": {
+    "quote": null,
+    "tone": "tinted",
+    "stats": [
+      { "_type": "stat", "value": 2400, "suffix": "+", "label": "alumni", "shape": "flower", "tint": "accent" },
+      { "_type": "stat", "value": 82, "suffix": "%", "label": "in better-paid roles", "shape": "circle", "tint": "dark" },
+      { "_type": "stat", "value": 140, "label": "volunteer mentors", "shape": "blob", "tint": "soft" },
+      { "_type": "stat", "value": 4.9, "label": "average class rating", "shape": "burst", "tint": "accent" }
+    ]
+  }
+}

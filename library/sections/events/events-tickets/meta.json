@@ -1,0 +1,12 @@
+{
+  "id": "events-tickets",
+  "category": "events",
+  "title": "Events, tickets",
+  "description": "Heading and a row of filter pills (all, online, in person) with a sliding highlight, then events shaped like paper tickets: a coloured stub with the date, a perforated edge, title, time, place, price and a register button. Tickets lift and tilt on hover.",
+  "tags": ["events", "calendar", "tickets", "workshops", "filter", "playful"],
+  "niches": ["*"],
+  "isPageTop": false,
+  "uses": { "ui": ["CtaButton", "SectionHeading"], "animation": ["useGsap"] },
+  "references": [],
+  "features": ["gsap"]
+}

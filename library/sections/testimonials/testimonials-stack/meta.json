@@ -1,0 +1,12 @@
+{
+  "id": "testimonials-stack",
+  "category": "testimonials",
+  "title": "Testimonials, card stack",
+  "description": "Heading and arrow buttons beside a messy stack of coloured testimonial cards. Visitors swipe or drag the top card away (it flies off and tucks in at the back) or use the arrows.",
+  "tags": ["testimonials", "swipe", "draggable", "cards", "playful"],
+  "niches": ["*"],
+  "isPageTop": false,
+  "uses": { "ui": ["SectionHeading"], "animation": [] },
+  "references": ["testimonial"],
+  "features": ["gsap", "draggable"]
+}

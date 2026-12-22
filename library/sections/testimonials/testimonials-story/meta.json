@@ -1,0 +1,12 @@
+{
+  "id": "testimonials-story",
+  "category": "testimonials",
+  "title": "Testimonials, featured story",
+  "description": "One featured story: a tall photo in an arch with a spinning round badge, beside a big quote that gets a highlighter swipe on scroll, the person's name, number chips and a button.",
+  "tags": ["testimonial", "story", "case-study", "quote", "playful"],
+  "niches": ["*"],
+  "isPageTop": false,
+  "uses": { "ui": ["CtaButton"], "animation": ["useGsap"] },
+  "references": ["testimonial"],
+  "features": ["gsap"]
+}

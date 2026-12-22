@@ -1,0 +1,21 @@
+{
+  "badge": "Spring cohort: applications are open",
+  "heading": "Loud, kind and",
+  "rotatingWords": ["wildly capable.", "fully booked.", "very hireable.", "in charge now."],
+  "body": "Sorella is a community where women learn real skills, find mentors who pick up the phone and land the work they actually want.",
+  "ctas": [
+    { "_type": "cta", "label": "Find your program", "style": "primary", "showArrow": true, "link": { "_type": "link", "kind": "url", "url": "/works" } },
+    { "_type": "cta", "label": "Meet the crew", "style": "secondary", "link": { "_type": "link", "kind": "url", "url": "/about" } }
+  ],
+  "stickers": [
+    { "_type": "sticker", "kind": "photo", "shape": "arch", "image": { "_type": "imageWithAlt", "_sanityAsset": "image@https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=600&h=600", "alt": "Smiling woman with curly hair" } },
+    { "_type": "sticker", "kind": "photo", "shape": "flower", "image": { "_type": "imageWithAlt", "_sanityAsset": "image@https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&h=600", "alt": "Portrait of a smiling woman" } },
+    { "_type": "sticker", "kind": "photo", "shape": "blob", "image": { "_type": "imageWithAlt", "_sanityAsset": "image@https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=600&h=600", "alt": "Women working together on laptops" } },
+    { "_type": "sticker", "kind": "photo", "shape": "squircle", "image": { "_type": "imageWithAlt", "_sanityAsset": "image@https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&h=600", "alt": "Woman smiling in an office" } },
+    { "_type": "sticker", "kind": "text", "shape": "burst", "tint": "accent", "label": "Est. 2019" },
+    { "_type": "sticker", "kind": "eyes", "shape": "circle", "tint": "dark", "label": "hi!" },
+    { "_type": "sticker", "kind": "text", "shape": "flower", "tint": "alt", "label": "500+ alumni" }
+  ],
+  "hint": "psst, you can throw these",
+  "size": "full"
+}

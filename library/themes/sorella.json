@@ -1,0 +1,24 @@
+{
+  "id": "sorella",
+  "name": "Playful community (Sorella)",
+  "fonts": {
+    "heading": { "google": "Bricolage_Grotesque", "fallback": "sans-serif" },
+    "body": { "google": "DM_Sans", "fallback": "sans-serif" }
+  },
+  "colors": {
+    "surface": "#FBF3E8",
+    "surface-alt": "#FFE7A6",
+    "surface-inverse": "#2A1433",
+    "fg": "#2A1433",
+    "fg-muted": "#6A5670",
+    "fg-inverse": "#FFF8EE",
+    "accent": "#F2542D",
+    "accent-hover": "#D63F1A",
+    "accent-fg": "#FFFFFF",
+    "border": "#E4D3C0"
+  },
+  "radius": {
+    "card": "1.75rem",
+    "button": "999px"
+  }
+}

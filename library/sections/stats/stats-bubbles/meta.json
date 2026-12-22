@@ -1,0 +1,12 @@
+{
+  "id": "stats-bubbles",
+  "category": "stats",
+  "title": "Stats, bubbles",
+  "description": "Heading, then big numbers that count up inside coloured shapes (circle, blob, flower, starburst) that slowly turn and wobble when touched, with an optional quote card beside them.",
+  "tags": ["stats", "numbers", "impact", "counter", "playful"],
+  "niches": ["*"],
+  "isPageTop": false,
+  "uses": { "ui": ["SectionHeading", "playful/shapes"], "animation": ["useGsap"] },
+  "references": [],
+  "features": ["gsap"]
+}
