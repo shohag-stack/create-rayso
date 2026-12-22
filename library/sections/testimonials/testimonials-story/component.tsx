@@ -51,7 +51,7 @@ export function TestimonialsStorySection({ eyebrow, heading, story, body, badgeT
   const src = imageSrc(story.photo, 1200);
 
   return (
-    <div ref={ref} className={sectionTone[tone]}>
+    <div ref={ref} className={`overflow-x-clip ${sectionTone[tone]}`}>
       <div className="container-site grid items-center gap-14 md:grid-cols-2 md:gap-16 lg:gap-24">
         <div className={`group relative mx-auto w-full max-w-md ${imageSide === "right" ? "md:order-2" : ""}`}>
           <div className="relative aspect-[4/5] overflow-hidden rounded-t-full rounded-b-card bg-surface-alt">

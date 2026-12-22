@@ -74,7 +74,7 @@ export function FeaturesTiltCardsSection({ eyebrow, heading, headingAccent, body
   if (list.length < 2) return null;
 
   return (
-    <div ref={ref} className={sectionTone[tone]}>
+    <div ref={ref} className={`overflow-x-clip ${sectionTone[tone]}`}>
       <div className="container-site">
         <SectionHeading eyebrow={eyebrow} heading={heading} headingAccent={headingAccent} body={body} align={align} />
 

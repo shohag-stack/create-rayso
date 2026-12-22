@@ -16,21 +16,21 @@ const decimals = (n: number) => (Number.isInteger(n) ? 0 : String(n).split(".")[
 const format = (n: number, places: number) => n.toLocaleString("en-US", { minimumFractionDigits: places, maximumFractionDigits: places });
 const tilts = ["-rotate-3", "rotate-2", "-rotate-1", "rotate-3"];
 
-function Bubble({ stat, index }: { stat: StatBubble; index: number }) {
+function Bubble({ stat, index, alone }: { stat: StatBubble; index: number; alone?: boolean }) {
   const shape = shapeProps(stat.shape ?? "blob");
   const spins = stat.shape === "flower" || stat.shape === "burst";
   return (
-    <div data-bubble className={`relative aspect-square w-full max-w-80 justify-self-center ${tilts[index % tilts.length]}`}>
+    <div data-bubble className={`relative aspect-square w-full max-w-80 justify-self-center ${alone ? "col-span-2 max-w-[48%] sm:col-span-1 sm:max-w-80" : ""} ${tilts[index % tilts.length]}`}>
       <div data-shape data-spin={spins || undefined} className={`absolute inset-0 ${shape.className} ${tint[stat.tint ?? "soft"]}`} style={shape.style} />
-      <div className={`relative flex size-full flex-col items-center justify-center px-[18%] text-center ${tint[stat.tint ?? "soft"].split(" ").find((c) => c.startsWith("text-"))}`}>
-        <p className="font-heading text-6xl leading-none font-extrabold tracking-[-0.05em] md:text-7xl">
+      <div className={`relative flex size-full flex-col items-center justify-center px-[16%] text-center ${tint[stat.tint ?? "soft"].split(" ").find((c) => c.startsWith("text-"))}`}>
+        <p className="font-heading text-4xl leading-none font-extrabold tracking-[-0.05em] sm:text-6xl md:text-7xl">
           {stat.prefix}
           <span data-count={stat.value} data-places={decimals(stat.value)}>
             {format(stat.value, decimals(stat.value))}
           </span>
           {stat.suffix}
         </p>
-        {stat.label && <p className="mt-3 text-sm leading-snug font-medium md:text-base">{stat.label}</p>}
+        {stat.label && <p className="mt-2 text-xs leading-snug font-medium sm:mt-3 sm:text-sm md:text-base">{stat.label}</p>}
       </div>
     </div>
   );
@@ -90,14 +90,14 @@ export function StatsBubblesSection({ eyebrow, heading, headingAccent, body, sta
   const hasQuote = Boolean(quote?.text);
 
   return (
-    <div ref={ref} className={sectionTone[tone]}>
+    <div ref={ref} className={`overflow-x-clip ${sectionTone[tone]}`}>
       <div className="container-site">
         <SectionHeading eyebrow={eyebrow} heading={heading} headingAccent={headingAccent} body={body} />
 
         <div className={`mt-14 grid items-center gap-10 md:mt-20 ${hasQuote ? "lg:grid-cols-[1fr_22rem]" : ""}`}>
-          <div className={`grid grid-cols-1 gap-8 sm:grid-cols-2 ${list.length >= 3 && !hasQuote ? "lg:grid-cols-3" : ""} ${list.length === 4 && !hasQuote ? "lg:grid-cols-4" : ""} ${list.length >= 3 && hasQuote ? "md:grid-cols-3" : ""}`}>
+          <div className={`grid grid-cols-2 gap-4 sm:gap-8 ${list.length >= 3 && !hasQuote ? "lg:grid-cols-3" : ""} ${list.length === 4 && !hasQuote ? "lg:grid-cols-4" : ""} ${list.length >= 3 && hasQuote ? "md:grid-cols-3" : ""}`}>
             {list.map((stat, i) => (
-              <Bubble key={stat._key ?? i} stat={stat} index={i} />
+              <Bubble key={stat._key ?? i} stat={stat} index={i} alone={list.length % 2 === 1 && i === list.length - 1} />
             ))}
           </div>
 

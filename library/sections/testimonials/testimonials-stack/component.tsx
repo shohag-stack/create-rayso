@@ -110,7 +110,7 @@ export function TestimonialsStackSection({ eyebrow, heading, headingAccent, body
   if (!n) return null;
 
   return (
-    <div className={sectionTone[tone]}>
+    <div className={`overflow-x-clip ${sectionTone[tone]}`}>
       <div className="container-site grid items-center gap-16 md:grid-cols-[1fr_1.1fr] lg:gap-24">
         <div>
           <SectionHeading eyebrow={eyebrow} heading={heading} headingAccent={headingAccent} body={body} />

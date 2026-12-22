@@ -38,6 +38,23 @@ adds them to the Studio sidebar, seeds them, and resolves `{ "_type":
 "reference", "_ref": "<_id>" }` in section seeds for the playground. Sections
 pick documents with an array of references; empty shows the newest.
 
+## Playful pieces and animation
+
+`components/animation/` holds the GSAP setup: `gsap.ts` registers
+ScrollTrigger, Draggable and InertiaPlugin, `useGsap(ref, setup, deps)` runs a
+section's GSAP code inside `gsap.matchMedia()` and reverts it on unmount (the
+setup gets `reducedMotion`, so decorative motion can be skipped while dragging
+still works), and `confetti.ts` bursts theme-coloured confetti from a button.
+Don't put a CSS `transition` on an element GSAP moves (wrap it instead): the
+two fight and the element freezes half way.
+
+`components/ui/playful/` has `shapes.ts` (circle, arch, rounded square, blob,
+flower, starburst, picked with `shapeField` from `fields/playful.ts`),
+`Sticker.tsx` (a die-cut photo, text or googly-eye sticker) and
+`GooglyEyes.tsx`. `components/icons/Doodles.tsx` has the drawn marks (star,
+heart, smiley, sparkle, flower, squiggle, curly arrow), picked with
+`doodleField`.
+
 ## Menus and footers
 
 Sections in `sections/navbar/` and `sections/footer/` are not page sections.
@@ -112,6 +129,16 @@ but `home`, `menuColor`, `sections`). Every navbar, footer or page section is a
 section id, or `{ "id", "variant", "content" }`: `variant` is a name from that
 section's `variants.json`, and `content` replaces seed fields (`null` removes
 one). `npm run check:library` validates niche files too.
+
+A niche can also bring its own demo documents: `"documents": { "work": [...],
+"post": [...], "testimonial": [...] }` replaces that type's `seed.json` in the
+template (same shape: an `_id` and `_type` on each). Point the niche's section
+`content` at those `_id`s; the build fails if any reference points at a
+document that isn't seeded.
+
+Built-in niches: `starter` (resort theme) and `sorella` (a playful women's
+community with the `sorella` theme, its own programs, journal posts and stories,
+and an extra `/events` page).
 
 `npm create rayso@latest <niche>` (`bin/create.js`) builds the template with
 only the sections the niche uses, installs it and starts the site. Until a

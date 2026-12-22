@@ -128,7 +128,7 @@ export function HeroStickerBoardSection({ badge, heading, rotatingWords, body, c
           </p>
         )}
 
-        <h1 className="max-w-6xl text-[13vw] leading-[0.92] font-extrabold tracking-[-0.045em] text-fg md:text-[8vw] xl:text-[7rem]">
+        <h1 className={`max-w-6xl leading-[0.92] font-extrabold tracking-[-0.045em] text-fg ${size === "full" ? "text-[13vw] md:text-[8vw] xl:text-[7rem]" : "max-w-4xl text-[11vw] md:text-[6vw] xl:text-[5.25rem]"}`}>
           <span data-reveal className="block whitespace-pre-line">
             {heading}
           </span>

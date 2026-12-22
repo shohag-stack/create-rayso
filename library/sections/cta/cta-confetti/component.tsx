@@ -79,8 +79,9 @@ export function CtaConfettiSection({ eyebrow, heading, body, ctas, highFive, tin
               <span key={li} className="block overflow-hidden pb-[0.08em]">
                 {line.split(" ").map((word, wi, words) => (
                   <Fragment key={wi}>
-                    <span data-word className="inline-block transition-transform duration-300 ease-out hover:-translate-y-2 hover:-rotate-6">
-                      {word}
+                    {/* GSAP moves the outer span; the hover wobble is a CSS transition on the inner one, so they don't fight */}
+                    <span data-word className="inline-block">
+                      <span className="inline-block transition-transform duration-300 ease-out hover:-translate-y-2 hover:-rotate-6">{word}</span>
                     </span>
                     {wi < words.length - 1 && " "}
                   </Fragment>

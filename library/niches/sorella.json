@@ -286,7 +286,7 @@
         },
         "cover": {
           "_type": "imageWithAlt",
-          "_sanityAsset": "image@https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=2000",
+          "_sanityAsset": "image@https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=2000",
           "alt": "Data Night School"
         },
         "excerpt": "Six evenings that take you from \"what is a pivot table\" to building the dashboard your team actually uses.",
@@ -658,7 +658,7 @@
         },
         "cover": {
           "_type": "imageWithAlt",
-          "_sanityAsset": "image@https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=2000",
+          "_sanityAsset": "image@https://images.unsplash.com/photo-1573165850883-9b0e18c44bd2?auto=format&fit=crop&w=2000",
           "alt": "Build Your Brand"
         },
         "excerpt": "For freelancers and makers: price your work, find your first ten clients and stop saying \"it's just a little thing I do\".",
@@ -782,7 +782,7 @@
         },
         "cover": {
           "_type": "imageWithAlt",
-          "_sanityAsset": "image@https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=2000",
+          "_sanityAsset": "image@https://images.unsplash.com/photo-1573164574572-cb89e39749b4?auto=format&fit=crop&w=2000",
           "alt": "Founders Fellowship"
         },
         "excerpt": "A funded year to build your own company, with a stipend, office space and a cohort that cheers at every win.",
@@ -906,7 +906,7 @@
         },
         "cover": {
           "_type": "imageWithAlt",
-          "_sanityAsset": "image@https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=2000",
+          "_sanityAsset": "image@https://images.unsplash.com/photo-1573497161161-c3e73707e25c?auto=format&fit=crop&w=2000",
           "alt": "The Returners Program"
         },
         "excerpt": "Back to work after a career break, at your pace: refresher classes, flexible placements and zero awkward questions about the gap.",
@@ -1171,7 +1171,7 @@
         },
         "cover": {
           "_type": "imageWithAlt",
-          "_sanityAsset": "image@https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=1400",
+          "_sanityAsset": "image@https://images.unsplash.com/photo-1573165231977-3f0e27806045?auto=format&fit=crop&w=1400",
           "alt": "We asked 200 hiring managers what makes a CV stand out"
         },
         "excerpt": "Spoiler: it isn't the fancy template. The results of our biggest survey yet, and what we're changing in our classes because of it.",
@@ -1282,7 +1282,7 @@
         },
         "cover": {
           "_type": "imageWithAlt",
-          "_sanityAsset": "image@https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=1400",
+          "_sanityAsset": "image@https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?auto=format&fit=crop&w=1400",
           "alt": "Inside our spring cohort: 40 women, 9 countries and one very loud group chat"
         },
         "excerpt": "Meet the women starting Data Night School and Speak Up Studio this spring, and find out what they hope to get out of it.",
@@ -1393,7 +1393,7 @@
         },
         "cover": {
           "_type": "imageWithAlt",
-          "_sanityAsset": "image@https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?auto=format&fit=crop&w=1400",
+          "_sanityAsset": "image@https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?auto=format&fit=crop&w=1400",
           "alt": "The 15-minute weekly money check-in that changed how we think about pay"
         },
         "excerpt": "No apps, no shame and no complicated budgets. Just one quarter of an hour on Sunday and a cup of something warm.",
@@ -1504,7 +1504,7 @@
         },
         "cover": {
           "_type": "imageWithAlt",
-          "_sanityAsset": "image@https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1400",
+          "_sanityAsset": "image@https://images.unsplash.com/photo-1573497620053-ea5300f94f21?auto=format&fit=crop&w=1400",
           "alt": "Coming back after a career break: a field guide"
         },
         "excerpt": "How to explain the gap (you don't have to), refresh your skills and find employers who get it.",
@@ -1615,7 +1615,7 @@
         },
         "cover": {
           "_type": "imageWithAlt",
-          "_sanityAsset": "image@https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1400",
+          "_sanityAsset": "image@https://images.unsplash.com/photo-1573496799652-408c2ac9fe98?auto=format&fit=crop&w=1400",
           "alt": "Meet the mentors: five women who always pick up the phone"
         },
         "excerpt": "Engineers, founders and one very patient accountant. Get to know the volunteers behind every Sorella program.",
@@ -2458,8 +2458,8 @@
             ],
             "image": {
               "_type": "imageWithAlt",
-              "_sanityAsset": "image@https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=1500",
-              "alt": "Friends laughing together"
+              "_sanityAsset": "image@https://images.unsplash.com/photo-1573164574048-f968d7ee9f20?auto=format&fit=crop&w=1500",
+              "alt": "Two women talking by a big window"
             }
           }
         }

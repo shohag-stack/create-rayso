@@ -25,7 +25,9 @@ const weekday = (date: string) => new Date(`${date}T12:00:00Z`).toLocaleDateStri
 function Ticket({ event, tone }: { event: EventTicket; tone: keyof typeof notch }) {
   const href = linkHref(event.link);
   return (
-    <article data-ticket className="group relative flex min-h-48 transition-transform duration-500 ease-out hover:-translate-y-1.5 hover:-rotate-1">
+    // GSAP animates the wrapper; the hover lift is a CSS transition on the ticket itself
+    <div data-ticket>
+    <article className="group relative flex min-h-48 transition-transform duration-500 ease-out hover:-translate-y-1.5 hover:-rotate-1">
       {/* Stub with the date */}
       <div className={`relative flex w-24 shrink-0 flex-col items-center justify-center rounded-l-card px-2 py-6 shadow-[0_20px_40px_-30px_rgb(0_0_0/0.5)] text-center transition-transform duration-500 group-hover:-translate-x-1 group-hover:-rotate-3 md:w-36 ${tint[event.tint ?? "accent"]}`}>
         <span className="text-xs font-semibold tracking-[0.2em] uppercase opacity-80">{month(event.date)}</span>
@@ -72,6 +74,7 @@ function Ticket({ event, tone }: { event: EventTicket; tone: keyof typeof notch 
         )}
       </div>
     </article>
+    </div>
   );
 }
 
@@ -116,7 +119,7 @@ export function EventsTicketsSection({ eyebrow, heading, headingAccent, body, ev
   if (!list.length) return null;
 
   return (
-    <div ref={ref} className={sectionTone[tone]}>
+    <div ref={ref} className={`overflow-x-clip ${sectionTone[tone]}`}>
       <div className="container-site">
         <SectionHeading eyebrow={eyebrow} heading={heading} headingAccent={headingAccent} body={body}>
           {showFilters && hasBoth && (
