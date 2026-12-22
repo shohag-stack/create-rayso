@@ -1,0 +1,12 @@
+{
+  "id": "features-tilt-cards",
+  "category": "features",
+  "title": "Features, tilting cards",
+  "description": "Heading, then two to four chunky coloured cards with a tag, an icon sticker, title, text, optional picture and a link. Cards are dealt in on scroll and tilt in 3D with a shine that follows the pointer.",
+  "tags": ["features", "programs", "services", "cards", "3d", "playful"],
+  "niches": ["*"],
+  "isPageTop": false,
+  "uses": { "ui": ["IconByName", "SectionHeading"], "animation": ["useGsap"] },
+  "references": [],
+  "features": ["gsap"]
+}

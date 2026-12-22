@@ -1,0 +1,15 @@
+{
+  "four, no pictures": {
+    "eyebrow": "What we believe",
+    "heading": "House rules",
+    "headingAccent": null,
+    "body": null,
+    "align": "center",
+    "cards": [
+      { "_type": "card", "icon": "heart", "title": "Kind beats clever", "body": "Every class starts with names and ends with high fives. Nobody gets left on read.", "tint": "accent" },
+      { "_type": "card", "icon": "users", "title": "Bring a friend", "body": "Every place you take comes with a free seat for a friend at our open evenings.", "tint": "alt" },
+      { "_type": "card", "icon": "chart", "title": "Ask for more", "body": "We practise negotiating until asking for the raise feels boring. Then you do it for real.", "tint": "soft" },
+      { "_type": "card", "icon": "sun", "title": "Joy is the point", "body": "Work is a big part of life. It should feel good, and so should getting there.", "tint": "dark" }
+    ]
+  }
+}

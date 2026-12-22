@@ -1,0 +1,17 @@
+{
+  "compact, no photos": {
+    "badge": null,
+    "heading": "Started at a kitchen table.\nNow it's",
+    "rotatingWords": ["a movement.", "a crew.", "a big deal."],
+    "body": "Three friends, one laptop and a group chat that got out of hand. Here is how Sorella became a home for thousands of women.",
+    "ctas": null,
+    "stickers": [
+      { "_type": "sticker", "kind": "text", "shape": "burst", "tint": "accent", "label": "Since 2019" },
+      { "_type": "sticker", "kind": "eyes", "shape": "circle", "tint": "dark", "label": "hello" },
+      { "_type": "sticker", "kind": "text", "shape": "flower", "tint": "alt", "label": "12 cities" },
+      { "_type": "sticker", "kind": "text", "shape": "blob", "tint": "soft", "label": "Run by women" }
+    ],
+    "hint": null,
+    "size": "compact"
+  }
+}

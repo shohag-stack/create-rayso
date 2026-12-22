@@ -1,0 +1,14 @@
+{
+  "eyebrow": "Kind words",
+  "heading": "Don't take our word.",
+  "headingAccent": "Take theirs.",
+  "body": "Alumni on what changed after their program. Unedited, apart from the swearing.",
+  "testimonials": [
+    { "_type": "reference", "_ref": "testimonial-amelia" },
+    { "_type": "reference", "_ref": "testimonial-priya" },
+    { "_type": "reference", "_ref": "testimonial-jonas" },
+    { "_type": "reference", "_ref": "testimonial-marco" }
+  ],
+  "hint": "Swipe the top card away",
+  "tone": "page"
+}

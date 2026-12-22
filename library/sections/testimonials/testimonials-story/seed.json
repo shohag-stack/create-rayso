@@ -1,0 +1,10 @@
+{
+  "eyebrow": "Her story",
+  "heading": null,
+  "story": { "_type": "reference", "_ref": "testimonial-priya" },
+  "body": "She joined a Tuesday night workshop to learn one tool. Eighteen months later she runs the team that hired her.",
+  "badgeText": "Real women · real jobs ·",
+  "cta": { "_type": "cta", "label": "Read more stories", "style": "primary", "showArrow": true, "link": { "_type": "link", "kind": "url", "url": "/blog" } },
+  "imageSide": "left",
+  "tone": "page"
+}

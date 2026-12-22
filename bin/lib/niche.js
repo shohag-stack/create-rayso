@@ -32,7 +32,7 @@ export async function loadNiche(id, libraryDir = LIBRARY_DIR) {
 }
 
 // Problems with a niche file, as readable lines (empty when it's fine)
-export function nicheErrors(niche, sections, themeIds) {
+export function nicheErrors(niche, sections, themeIds, documents = []) {
   const where = `niches/${niche.id}.json`;
   const errors = [];
   const byId = new Map(sections.map((s) => [s.id, s]));
@@ -64,6 +64,12 @@ export function nicheErrors(niche, sections, themeIds) {
   for (const p of pages) {
     if (p.id !== 'home' && !p.slug) errors.push(`${where}: page "${p.id}" needs a "slug"`);
     for (const e of p.sections ?? []) checkEntry(e, null, `page "${p.id}" section`);
+  }
+  // "documents": { "<document type id>": [ demo documents ] } replaces that type's seed.json
+  for (const [type, docs] of Object.entries(niche.documents ?? {})) {
+    const d = documents.find((x) => x.id === type);
+    if (!d) errors.push(`${where}: documents "${type}" is not a document type in library/documents`);
+    else if (!Array.isArray(docs) || docs.some((doc) => !doc?._id || doc._type !== d.typeName)) errors.push(`${where}: every "${type}" document needs an _id and _type "${d.typeName}"`);
   }
   errors.push(...seedMediaErrors(niche, where));
   return errors;

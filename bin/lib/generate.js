@@ -290,6 +290,16 @@ function toQueryShape(value, slugs, docs = {}) {
   return out;
 }
 
+// _refs in seed content that point at no seeded document (they would show as empty cards)
+function danglingRefs(value, ids, found = new Set()) {
+  if (Array.isArray(value)) value.forEach((v) => danglingRefs(v, ids, found));
+  else if (value && typeof value === 'object') {
+    if (value._type === 'reference' && typeof value._ref === 'string' && !ids.has(value._ref)) found.add(value._ref);
+    Object.values(value).forEach((v) => danglingRefs(v, ids, found));
+  }
+  return [...found];
+}
+
 // ── CLAUDE.md inventory ───────────────────────────────────────────────────────
 
 async function writeInventory(targetDir, sections) {
@@ -326,9 +336,10 @@ async function removeGitkeeps(dir) {
  * @param {string | SectionEntry} [o.navbar]  navbar for Site settings (default: the first navbar section)
  * @param {string | SectionEntry} [o.footer]  footer for Site settings (default: the first footer section)
  * SectionEntry: { id, variant?: a name from the section's variants.json, content?: fields that replace the seed's }
+ * @param {Record<string, object[]>} [o.documentSeeds] demo documents per document type id, in place of that type's seed.json
  * @param {boolean} [o.preview]   also write a /library page rendering every section from seed content
  */
-export async function generateTemplate({ targetDir, sections, documents: allDocuments = [], theme, pages: pageList, siteName, navbar: navbarEntry, footer: footerEntry, preview = false, libraryDir = LIBRARY_DIR }) {
+export async function generateTemplate({ targetDir, sections, documents: allDocuments = [], documentSeeds = {}, theme, pages: pageList, siteName, navbar: navbarEntry, footer: footerEntry, preview = false, libraryDir = LIBRARY_DIR }) {
   keyCounter = 0;
   const sectionsById = new Map(sections.map((s) => [s.id, s]));
   const pages = pageList.map((p) => ({ ...p, sections: p.sections.map(toEntry) }));
@@ -345,7 +356,8 @@ export async function generateTemplate({ targetDir, sections, documents: allDocu
   if (footerId && sectionsById.get(footerId)?.category !== 'footer') throw new Error(`"${footerId}" is not a footer section`);
 
   const used = new Set(sections.flatMap((s) => s.references ?? []));
-  const documents = allDocuments.filter((d) => used.has(d.id));
+  // A niche can bring its own demo documents (its programs, posts, people) in place of the library's
+  const documents = allDocuments.filter((d) => used.has(d.id)).map((d) => (documentSeeds[d.id] ? { ...d, seed: documentSeeds[d.id] } : d));
   const missingDocs = [...used].filter((id) => !documents.some((d) => d.id === id));
   if (missingDocs.length) throw new Error(`Sections reference unknown document types: ${missingDocs.join(', ')}`);
 
@@ -389,6 +401,8 @@ export async function generateTemplate({ targetDir, sections, documents: allDocu
   const settings = { _id: 'siteSettings', _type: 'siteSettings', siteName, ...(navbar ? { navbar } : {}), ...(footer ? { footer } : {}) };
   const seededDocs = documents.flatMap((d) => d.seed.map(withKeys));
   const docs = [settings, ...seededDocs, ...pageDocuments(pages, sectionsById)];
+  const missingRefs = danglingRefs(docs, new Set(docs.map((d) => d._id)));
+  if (missingRefs.length) throw new Error(`Demo content references documents that aren't seeded: ${missingRefs.join(', ')}`);
   await write('seed/demo-content.ndjson', docs.map((d) => JSON.stringify(d)).join('\n') + '\n');
 
   // The same content in query shape: the site shows it until a Sanity project is connected

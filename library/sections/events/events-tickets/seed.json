@@ -1,0 +1,15 @@
+{
+  "eyebrow": "Coming up",
+  "heading": "Come for the talk.",
+  "headingAccent": "Stay for the snacks.",
+  "events": [
+    { "_type": "event", "title": "Ask for the raise: a negotiation night", "date": "2027-02-11", "time": "6:30 to 8:30 pm", "location": "Leeds, The Corn Exchange", "format": "in-person", "price": "Free", "buttonLabel": "Grab a seat", "link": { "_type": "link", "kind": "url", "url": "/contact" }, "tint": "accent" },
+    { "_type": "event", "title": "Spreadsheets for people who hate spreadsheets", "date": "2027-02-18", "time": "12:00 to 1:00 pm", "location": "Zoom", "format": "online", "price": "Free", "buttonLabel": "Register", "link": { "_type": "link", "kind": "url", "url": "/contact" }, "tint": "dark" },
+    { "_type": "event", "title": "Portfolio clinic with design leads", "date": "2027-03-04", "time": "5:00 to 7:00 pm", "location": "Manchester, Ancoats Works", "format": "in-person", "price": "£8", "buttonLabel": "Book a slot", "link": { "_type": "link", "kind": "url", "url": "/contact" }, "tint": "alt" },
+    { "_type": "event", "title": "Founders' breakfast: pitch it in 90 seconds", "date": "2027-03-19", "time": "8:00 to 9:30 am", "location": "Google Meet", "format": "online", "price": "Free", "buttonLabel": "Register", "link": { "_type": "link", "kind": "url", "url": "/contact" }, "tint": "soft" }
+  ],
+  "showFilters": true,
+  "filterLabels": { "all": "Everything", "online": "Online", "inPerson": "In person" },
+  "cta": { "_type": "cta", "label": "See all events", "style": "secondary", "showArrow": true, "link": { "_type": "link", "kind": "url", "url": "/events" } },
+  "tone": "page"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "hero-sticker-board",
+  "category": "hero",
+  "title": "Hero, sticker board",
+  "description": "Huge centred heading whose last line swaps between words over a drawn squiggle, with photo, text and googly-eye stickers scattered around it that visitors can drag and throw. Options: badge, buttons, hint note.",
+  "tags": ["playful", "stickers", "draggable", "animated-text", "community", "fun"],
+  "niches": ["community", "nonprofit", "women", "education", "kids", "creative", "events", "sorella"],
+  "isPageTop": true,
+  "uses": { "ui": ["CtaButton", "playful/Sticker", "playful/GooglyEyes", "playful/shapes"], "animation": ["useGsap"] },
+  "references": [],
+  "features": ["gsap", "draggable"]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "cta-confetti",
+  "category": "cta",
+  "title": "Call to action, confetti",
+  "description": "A big coloured panel with a heading whose words wobble under the pointer, floating doodles that follow the pointer, buttons and an optional high-five button that bursts confetti, counts up and answers with a funny line.",
+  "tags": ["cta", "confetti", "playful", "fun", "closing", "donate", "signup"],
+  "niches": ["*"],
+  "isPageTop": false,
+  "uses": { "ui": ["CtaButton"], "animation": ["useGsap", "confetti"] },
+  "references": [],
+  "features": ["gsap"]
+}

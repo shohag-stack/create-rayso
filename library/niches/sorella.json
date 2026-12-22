@@ -1,0 +1,2469 @@
+{
+  "id": "sorella",
+  "title": "Sorella (women's community, playful)",
+  "description": "A playful, premium site for a women's community, nonprofit or academy: draggable sticker hero, crossed tickers, counting stats, tilting program cards, event tickets, a swipeable story stack and a confetti call to action.",
+  "theme": "sorella",
+  "siteName": "Sorella",
+  "navbar": {
+    "id": "navbar-floating",
+    "content": {
+      "brandName": "Sorella",
+      "links": [
+        {
+          "_type": "navLink",
+          "label": "Programs",
+          "link": {
+            "_type": "link",
+            "kind": "url",
+            "url": "/works"
+          }
+        },
+        {
+          "_type": "navLink",
+          "label": "Events",
+          "link": {
+            "_type": "link",
+            "kind": "url",
+            "url": "/events"
+          }
+        },
+        {
+          "_type": "navLink",
+          "label": "About",
+          "link": {
+            "_type": "link",
+            "kind": "url",
+            "url": "/about"
+          }
+        },
+        {
+          "_type": "navLink",
+          "label": "Journal",
+          "link": {
+            "_type": "link",
+            "kind": "url",
+            "url": "/blog"
+          }
+        },
+        {
+          "_type": "navLink",
+          "label": "Contact",
+          "link": {
+            "_type": "link",
+            "kind": "url",
+            "url": "/contact"
+          }
+        }
+      ],
+      "ctas": [
+        {
+          "_type": "cta",
+          "label": "Apply now",
+          "style": "primary",
+          "link": {
+            "_type": "link",
+            "kind": "url",
+            "url": "/contact"
+          }
+        }
+      ]
+    }
+  },
+  "footer": {
+    "id": "footer-wordmark",
+    "content": {
+      "wordmark": "sorella",
+      "wordmarkColor": "accent",
+      "tagline": "Made loudly, with love, by women who mean it.",
+      "topLinks": [
+        {
+          "_type": "navLink",
+          "label": "Programs",
+          "link": {
+            "_type": "link",
+            "kind": "url",
+            "url": "/works"
+          }
+        },
+        {
+          "_type": "navLink",
+          "label": "Events",
+          "link": {
+            "_type": "link",
+            "kind": "url",
+            "url": "/events"
+          }
+        },
+        {
+          "_type": "navLink",
+          "label": "About",
+          "link": {
+            "_type": "link",
+            "kind": "url",
+            "url": "/about"
+          }
+        },
+        {
+          "_type": "navLink",
+          "label": "Journal",
+          "link": {
+            "_type": "link",
+            "kind": "url",
+            "url": "/blog"
+          }
+        },
+        {
+          "_type": "navLink",
+          "label": "Contact",
+          "link": {
+            "_type": "link",
+            "kind": "url",
+            "url": "/contact"
+          }
+        }
+      ],
+      "secondaryLinks": [
+        {
+          "_type": "navLink",
+          "label": "Become a mentor",
+          "link": {
+            "_type": "link",
+            "kind": "url",
+            "url": "/contact"
+          }
+        },
+        {
+          "_type": "navLink",
+          "label": "Partner with us",
+          "link": {
+            "_type": "link",
+            "kind": "url",
+            "url": "/contact"
+          }
+        },
+        {
+          "_type": "navLink",
+          "label": "Donate",
+          "link": {
+            "_type": "link",
+            "kind": "url",
+            "url": "/contact"
+          }
+        }
+      ],
+      "socialLinks": [
+        {
+          "_type": "socialLink",
+          "platform": "instagram",
+          "url": "https://instagram.com/"
+        },
+        {
+          "_type": "socialLink",
+          "platform": "tiktok",
+          "url": "https://tiktok.com/"
+        },
+        {
+          "_type": "socialLink",
+          "platform": "linkedin",
+          "url": "https://linkedin.com/"
+        },
+        {
+          "_type": "socialLink",
+          "platform": "youtube",
+          "url": "https://youtube.com/"
+        }
+      ],
+      "legalLinks": null,
+      "copyright": "© {year} Sorella Collective. All rights reserved."
+    }
+  },
+  "documents": {
+    "testimonial": [
+      {
+        "_id": "testimonial-amara",
+        "_type": "testimonial",
+        "name": "Amara Osei",
+        "role": "UX designer",
+        "company": "Fieldnote",
+        "quote": "I applied at 1 am on a whim. Six months later I'm the one in meetings asking \"have we talked to users?\" and people actually listen.",
+        "photo": {
+          "_type": "imageWithAlt",
+          "_sanityAsset": "image@https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800",
+          "alt": "Portrait of Amara Osei"
+        },
+        "stats": [
+          {
+            "_key": "s1",
+            "value": "2x",
+            "label": "salary in 18 months"
+          },
+          {
+            "_key": "s2",
+            "value": "6 weeks",
+            "label": "from first class to offer"
+          }
+        ]
+      },
+      {
+        "_id": "testimonial-mei",
+        "_type": "testimonial",
+        "name": "Mei Tanaka",
+        "role": "Founder",
+        "company": "Small Batch Studio",
+        "quote": "The fellowship paid my rent while I built the business. The cohort paid in pep talks, which honestly mattered more.",
+        "photo": {
+          "_type": "imageWithAlt",
+          "_sanityAsset": "image@https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800",
+          "alt": "Portrait of Mei Tanaka"
+        },
+        "stats": [
+          {
+            "_key": "s1",
+            "value": "14",
+            "label": "clients in year one"
+          },
+          {
+            "_key": "s2",
+            "value": "3",
+            "label": "people hired"
+          }
+        ]
+      },
+      {
+        "_id": "testimonial-lucia",
+        "_type": "testimonial",
+        "name": "Lucía Ferreira",
+        "role": "Data analyst",
+        "company": "Kinship Bank",
+        "quote": "I used to hide from spreadsheets. Now I build the dashboard everyone opens on Monday morning. My mum is extremely smug about it.",
+        "photo": {
+          "_type": "imageWithAlt",
+          "_sanityAsset": "image@https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=800",
+          "alt": "Portrait of Lucía Ferreira"
+        },
+        "stats": [
+          {
+            "_key": "s1",
+            "value": "+38%",
+            "label": "pay rise"
+          }
+        ]
+      },
+      {
+        "_id": "testimonial-grace",
+        "_type": "testimonial",
+        "name": "Grace Mensah",
+        "role": "Product manager",
+        "company": "Northpaw",
+        "quote": "Coming back after five years at home felt impossible. The returners program made it feel normal, then made it feel easy.",
+        "photo": {
+          "_type": "imageWithAlt",
+          "_sanityAsset": "image@https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=800",
+          "alt": "Portrait of Grace Mensah"
+        },
+        "stats": [
+          {
+            "_key": "s1",
+            "value": "5 years",
+            "label": "career break"
+          },
+          {
+            "_key": "s2",
+            "value": "1",
+            "label": "very good new job"
+          }
+        ]
+      }
+    ],
+    "work": [
+      {
+        "_id": "work-data-night-school",
+        "_type": "work",
+        "title": "Data Night School",
+        "slug": {
+          "_type": "slug",
+          "current": "data-night-school"
+        },
+        "cover": {
+          "_type": "imageWithAlt",
+          "_sanityAsset": "image@https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=2000",
+          "alt": "Data Night School"
+        },
+        "excerpt": "Six evenings that take you from \"what is a pivot table\" to building the dashboard your team actually uses.",
+        "category": "Workshop",
+        "client": "Ledgerly",
+        "year": "2027",
+        "services": [
+          "Spreadsheets",
+          "SQL basics",
+          "Dashboards"
+        ],
+        "orderRank": 1,
+        "body": [
+          {
+            "_type": "block",
+            "_key": "b001",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b002",
+                "text": "What it is",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b003",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b004",
+                "text": "Data Night School runs two evenings a week for six weeks. Every class is hands-on: you work with real, slightly messy data from our partner companies, and a mentor sits with every group of four.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b005",
+            "style": "blockquote",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b006",
+                "text": "By week three I'd automated the report that used to eat my Fridays.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b007",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b008",
+                "text": "What you leave with",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b009",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b010",
+                "text": "A portfolio of three real projects, a certificate our partners recognise and a direct introduction to at least two hiring managers.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b011",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b012",
+                "text": "Who it's for",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b013",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b014",
+                "text": "Anyone who identifies as a woman and wants to grow at work. No degree, no fancy CV and no previous experience needed. Bring curiosity and a laptop; we will lend you one if you need it.",
+                "marks": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_id": "work-speak-up-studio",
+        "_type": "work",
+        "title": "Speak Up Studio",
+        "slug": {
+          "_type": "slug",
+          "current": "speak-up-studio"
+        },
+        "cover": {
+          "_type": "imageWithAlt",
+          "_sanityAsset": "image@https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=2000",
+          "alt": "Speak Up Studio"
+        },
+        "excerpt": "Public speaking for people whose hands shake. Four weeks, one tiny stage and a lot of very supportive clapping.",
+        "category": "Workshop",
+        "client": "Brightloom",
+        "year": "2027",
+        "services": [
+          "Public speaking",
+          "Storytelling",
+          "Pitching"
+        ],
+        "orderRank": 2,
+        "body": [
+          {
+            "_type": "block",
+            "_key": "b015",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b016",
+                "text": "What it is",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b017",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b018",
+                "text": "We start with a thirty-second introduction and finish with a five-minute talk in front of a real audience. In between: breathing, structure, slides that don't put people to sleep and a lot of practice.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b019",
+            "style": "blockquote",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b020",
+                "text": "I gave my first conference talk four months after the course. I still can't believe I said yes.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b021",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b022",
+                "text": "What you leave with",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b023",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b024",
+                "text": "A recorded talk for your portfolio, a pitch you can use tomorrow and the knowledge that you've survived the scariest bit already.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b025",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b026",
+                "text": "Who it's for",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b027",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b028",
+                "text": "Anyone who identifies as a woman and wants to grow at work. No degree, no fancy CV and no previous experience needed. Bring curiosity and a laptop; we will lend you one if you need it.",
+                "marks": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_id": "work-product-placement",
+        "_type": "work",
+        "title": "Product Placement",
+        "slug": {
+          "_type": "slug",
+          "current": "product-placement"
+        },
+        "cover": {
+          "_type": "imageWithAlt",
+          "_sanityAsset": "image@https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=2000",
+          "alt": "Product Placement"
+        },
+        "excerpt": "A paid three-month placement inside a product team, with a mentor who checks in every single week.",
+        "category": "Placement",
+        "client": "Fieldnote",
+        "year": "2027",
+        "services": [
+          "Product",
+          "Research",
+          "Paid placement"
+        ],
+        "orderRank": 3,
+        "body": [
+          {
+            "_type": "block",
+            "_key": "b029",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b030",
+                "text": "What it is",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b031",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b032",
+                "text": "You join a product team at one of our partner companies for three months, paid at the market rate. You work on a real problem from day one, with a Sorella mentor in your corner and a cohort to swap notes with.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b033",
+            "style": "blockquote",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b034",
+                "text": "Everyone assumed I'd been doing this for years. I'd been doing it for eleven days.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b035",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b036",
+                "text": "What you leave with",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b037",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b038",
+                "text": "Three months of real experience, a reference from the team and, for seven in ten placements so far, a job offer at the end.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b039",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b040",
+                "text": "Who it's for",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b041",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b042",
+                "text": "Anyone who identifies as a woman and wants to grow at work. No degree, no fancy CV and no previous experience needed. Bring curiosity and a laptop; we will lend you one if you need it.",
+                "marks": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_id": "work-build-your-brand",
+        "_type": "work",
+        "title": "Build Your Brand",
+        "slug": {
+          "_type": "slug",
+          "current": "build-your-brand"
+        },
+        "cover": {
+          "_type": "imageWithAlt",
+          "_sanityAsset": "image@https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=2000",
+          "alt": "Build Your Brand"
+        },
+        "excerpt": "For freelancers and makers: price your work, find your first ten clients and stop saying \"it's just a little thing I do\".",
+        "category": "Workshop",
+        "client": "Oaktide",
+        "year": "2027",
+        "services": [
+          "Pricing",
+          "Marketing",
+          "Freelancing"
+        ],
+        "orderRank": 4,
+        "body": [
+          {
+            "_type": "block",
+            "_key": "b043",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b044",
+                "text": "What it is",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b045",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b046",
+                "text": "Eight Saturday mornings on the business side of doing your own thing: pricing, proposals, contracts, social media that doesn't take over your life and how to say no to the wrong clients.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b047",
+            "style": "blockquote",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b048",
+                "text": "I doubled my day rate in the second week. Nobody blinked.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b049",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b050",
+                "text": "What you leave with",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b051",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b052",
+                "text": "A pricing sheet, a proposal template, a simple website plan and a peer group that will keep you honest.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b053",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b054",
+                "text": "Who it's for",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b055",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b056",
+                "text": "Anyone who identifies as a woman and wants to grow at work. No degree, no fancy CV and no previous experience needed. Bring curiosity and a laptop; we will lend you one if you need it.",
+                "marks": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_id": "work-founders-fellowship",
+        "_type": "work",
+        "title": "Founders Fellowship",
+        "slug": {
+          "_type": "slug",
+          "current": "founders-fellowship"
+        },
+        "cover": {
+          "_type": "imageWithAlt",
+          "_sanityAsset": "image@https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=2000",
+          "alt": "Founders Fellowship"
+        },
+        "excerpt": "A funded year to build your own company, with a stipend, office space and a cohort that cheers at every win.",
+        "category": "Fellowship",
+        "client": "Kinship Bank",
+        "year": "2027",
+        "services": [
+          "Funding",
+          "Mentoring",
+          "Office space"
+        ],
+        "orderRank": 5,
+        "body": [
+          {
+            "_type": "block",
+            "_key": "b057",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b058",
+                "text": "What it is",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b059",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b060",
+                "text": "Twelve founders a year receive a monthly stipend, a desk in our studio and a mentor who has built a company before. We meet every Thursday to share numbers, wins and the occasional disaster.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b061",
+            "style": "blockquote",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b062",
+                "text": "The stipend bought me time. The Thursdays bought me courage.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b063",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b064",
+                "text": "What you leave with",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b065",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b066",
+                "text": "A year of runway, a network of investors and customers, and a demo day where the room is on your side.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b067",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b068",
+                "text": "Who it's for",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b069",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b070",
+                "text": "Anyone who identifies as a woman and wants to grow at work. No degree, no fancy CV and no previous experience needed. Bring curiosity and a laptop; we will lend you one if you need it.",
+                "marks": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_id": "work-returners",
+        "_type": "work",
+        "title": "The Returners Program",
+        "slug": {
+          "_type": "slug",
+          "current": "returners"
+        },
+        "cover": {
+          "_type": "imageWithAlt",
+          "_sanityAsset": "image@https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=2000",
+          "alt": "The Returners Program"
+        },
+        "excerpt": "Back to work after a career break, at your pace: refresher classes, flexible placements and zero awkward questions about the gap.",
+        "category": "Placement",
+        "client": "Northpaw",
+        "year": "2027",
+        "services": [
+          "Career break",
+          "Flexible hours",
+          "Paid placement"
+        ],
+        "orderRank": 6,
+        "body": [
+          {
+            "_type": "block",
+            "_key": "b071",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b072",
+                "text": "What it is",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b073",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b074",
+                "text": "For women coming back after caring for children, family or themselves. Four weeks of refresher classes, then a paid, flexible placement with an employer that has signed our returners pledge.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b075",
+            "style": "blockquote",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b076",
+                "text": "Nobody asked me to explain the gap. They asked what I wanted to do next.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b077",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b078",
+                "text": "What you leave with",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b079",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b080",
+                "text": "Up-to-date skills, a recent role on your CV and an employer who already knows what you are worth.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b081",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b082",
+                "text": "Who it's for",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b083",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b084",
+                "text": "Anyone who identifies as a woman and wants to grow at work. No degree, no fancy CV and no previous experience needed. Bring curiosity and a laptop; we will lend you one if you need it.",
+                "marks": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "post": [
+      {
+        "_id": "post-ask-for-the-raise",
+        "_type": "post",
+        "title": "How to ask for a raise without apologising once",
+        "slug": {
+          "_type": "slug",
+          "current": "ask-for-the-raise"
+        },
+        "cover": {
+          "_type": "imageWithAlt",
+          "_sanityAsset": "image@https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1400",
+          "alt": "How to ask for a raise without apologising once"
+        },
+        "excerpt": "A script, a spreadsheet and one deep breath. Our negotiation coach on the conversation most of us put off for years.",
+        "category": "Career",
+        "publishedAt": "2026-12-08",
+        "author": {
+          "name": "Nia Bello",
+          "photo": {
+            "_type": "imageWithAlt",
+            "_sanityAsset": "image@https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200",
+            "alt": "Nia Bello"
+          }
+        },
+        "body": [
+          {
+            "_type": "block",
+            "_key": "b085",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b086",
+                "text": "Most of us have rehearsed this conversation in the shower more times than we've actually had it. Here is how our coaches teach it.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b087",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b088",
+                "text": "Do the homework first",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b089",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b090",
+                "text": "Write down three things you've delivered this year, with numbers if you can. Then find out what the role pays elsewhere. Our partners share salary bands, and so do most job boards now.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b091",
+            "style": "blockquote",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b092",
+                "text": "You are not asking for a favour. You are updating a price.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b093",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b094",
+                "text": "Say the number, then stop talking",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b095",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b096",
+                "text": "Name a figure at the top of your range and let the silence do the work. It will feel like an hour. It will be about four seconds.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b097",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b098",
+                "text": "If the answer is no",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b099",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b100",
+                "text": "Ask what it would take, and when you can talk again. Put the date in both calendars before you leave the room.",
+                "marks": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_id": "post-what-hiring-managers-want",
+        "_type": "post",
+        "title": "We asked 200 hiring managers what makes a CV stand out",
+        "slug": {
+          "_type": "slug",
+          "current": "what-hiring-managers-want"
+        },
+        "cover": {
+          "_type": "imageWithAlt",
+          "_sanityAsset": "image@https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=1400",
+          "alt": "We asked 200 hiring managers what makes a CV stand out"
+        },
+        "excerpt": "Spoiler: it isn't the fancy template. The results of our biggest survey yet, and what we're changing in our classes because of it.",
+        "category": "Research",
+        "publishedAt": "2026-11-20",
+        "author": {
+          "name": "Lucía Ferreira",
+          "photo": {
+            "_type": "imageWithAlt",
+            "_sanityAsset": "image@https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200",
+            "alt": "Lucía Ferreira"
+          }
+        },
+        "body": [
+          {
+            "_type": "block",
+            "_key": "b101",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b102",
+                "text": "This autumn we asked 200 hiring managers at our partner companies one question: what makes you call someone back?",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b103",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b104",
+                "text": "Results first",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b105",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b106",
+                "text": "Clear results beat long lists of duties. Three in four managers said one line with a number in it is worth more than a paragraph of responsibilities.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b107",
+            "style": "blockquote",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b108",
+                "text": "Tell me what changed because you were there.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b109",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b110",
+                "text": "What we're changing",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b111",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b112",
+                "text": "Every program now ends with a CV session where you rewrite each bullet as a result. Alumni can book one for free, any time.",
+                "marks": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_id": "post-spring-cohort",
+        "_type": "post",
+        "title": "Inside our spring cohort: 40 women, 9 countries and one very loud group chat",
+        "slug": {
+          "_type": "slug",
+          "current": "spring-cohort"
+        },
+        "cover": {
+          "_type": "imageWithAlt",
+          "_sanityAsset": "image@https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=1400",
+          "alt": "Inside our spring cohort: 40 women, 9 countries and one very loud group chat"
+        },
+        "excerpt": "Meet the women starting Data Night School and Speak Up Studio this spring, and find out what they hope to get out of it.",
+        "category": "Community",
+        "publishedAt": "2026-11-02",
+        "author": {
+          "name": "Mei Tanaka",
+          "photo": {
+            "_type": "imageWithAlt",
+            "_sanityAsset": "image@https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200",
+            "alt": "Mei Tanaka"
+          }
+        },
+        "body": [
+          {
+            "_type": "block",
+            "_key": "b113",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b114",
+                "text": "Forty women, nine countries and an age range of 19 to 61. This is our biggest and most mixed cohort yet.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b115",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b116",
+                "text": "Why they're here",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b117",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b118",
+                "text": "Some want a new job, some want a better one, a few just want to stop feeling scared of spreadsheets. All of them want company on the way.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b119",
+            "style": "blockquote",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b120",
+                "text": "I wanted somewhere I didn't have to be the only one.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b121",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b122",
+                "text": "Follow along",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b123",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b124",
+                "text": "We'll share their progress here every month. Say hello at an open evening if you're curious.",
+                "marks": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_id": "post-money-check-in",
+        "_type": "post",
+        "title": "The 15-minute weekly money check-in that changed how we think about pay",
+        "slug": {
+          "_type": "slug",
+          "current": "money-check-in"
+        },
+        "cover": {
+          "_type": "imageWithAlt",
+          "_sanityAsset": "image@https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?auto=format&fit=crop&w=1400",
+          "alt": "The 15-minute weekly money check-in that changed how we think about pay"
+        },
+        "excerpt": "No apps, no shame and no complicated budgets. Just one quarter of an hour on Sunday and a cup of something warm.",
+        "category": "Money",
+        "publishedAt": "2026-10-15",
+        "author": {
+          "name": "Grace Mensah",
+          "photo": {
+            "_type": "imageWithAlt",
+            "_sanityAsset": "image@https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200",
+            "alt": "Grace Mensah"
+          }
+        },
+        "body": [
+          {
+            "_type": "block",
+            "_key": "b125",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b126",
+                "text": "Money talk in our community used to be whispered. Now there's a standing Sunday check-in that hundreds of alumni join.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b127",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b128",
+                "text": "The routine",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b129",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b130",
+                "text": "Five minutes to look at what came in and went out. Five minutes to move money where it should go. Five minutes to write down one thing you want to change.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b131",
+            "style": "blockquote",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b132",
+                "text": "Looking is the hard part. Everything after that is admin.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b133",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b134",
+                "text": "Try it this week",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b135",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b136",
+                "text": "Download our one-page sheet from the members area, or just use the back of an envelope. The point is to look.",
+                "marks": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_id": "post-returning-after-a-break",
+        "_type": "post",
+        "title": "Coming back after a career break: a field guide",
+        "slug": {
+          "_type": "slug",
+          "current": "returning-after-a-break"
+        },
+        "cover": {
+          "_type": "imageWithAlt",
+          "_sanityAsset": "image@https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1400",
+          "alt": "Coming back after a career break: a field guide"
+        },
+        "excerpt": "How to explain the gap (you don't have to), refresh your skills and find employers who get it.",
+        "category": "Career",
+        "publishedAt": "2026-09-28",
+        "author": {
+          "name": "Nia Bello",
+          "photo": {
+            "_type": "imageWithAlt",
+            "_sanityAsset": "image@https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200",
+            "alt": "Nia Bello"
+          }
+        },
+        "body": [
+          {
+            "_type": "block",
+            "_key": "b137",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b138",
+                "text": "One in three women in our programs has taken a break from work. Here is what we've learned from helping hundreds of them back.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b139",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b140",
+                "text": "The gap is not a secret",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b141",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b142",
+                "text": "One honest line on your CV is enough. Employers who make a fuss about it are telling you something useful about themselves.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b143",
+            "style": "blockquote",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b144",
+                "text": "I stopped apologising for the gap and started talking about what I'd learned in it.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b145",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b146",
+                "text": "Start small",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b147",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b148",
+                "text": "A short course or a flexible placement gets the habits back fast. Our returners program is built for exactly this.",
+                "marks": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "_id": "post-meet-the-mentors",
+        "_type": "post",
+        "title": "Meet the mentors: five women who always pick up the phone",
+        "slug": {
+          "_type": "slug",
+          "current": "meet-the-mentors"
+        },
+        "cover": {
+          "_type": "imageWithAlt",
+          "_sanityAsset": "image@https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1400",
+          "alt": "Meet the mentors: five women who always pick up the phone"
+        },
+        "excerpt": "Engineers, founders and one very patient accountant. Get to know the volunteers behind every Sorella program.",
+        "category": "Community",
+        "publishedAt": "2026-09-10",
+        "author": {
+          "name": "Amara Osei",
+          "photo": {
+            "_type": "imageWithAlt",
+            "_sanityAsset": "image@https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200",
+            "alt": "Amara Osei"
+          }
+        },
+        "body": [
+          {
+            "_type": "block",
+            "_key": "b149",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b150",
+                "text": "Every Sorella program pairs you with a mentor. They are volunteers, and they are wonderful.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b151",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b152",
+                "text": "Why they do it",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b153",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b154",
+                "text": "Most of them had someone who opened a door for them, and want to pay it forward. A few, they admit, just like being asked for advice.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b155",
+            "style": "blockquote",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b156",
+                "text": "The best mentors don't have all the answers. They have good questions and they reply to texts.",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b157",
+            "style": "h2",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b158",
+                "text": "Become one",
+                "marks": []
+              }
+            ]
+          },
+          {
+            "_type": "block",
+            "_key": "b159",
+            "style": "normal",
+            "markDefs": [],
+            "children": [
+              {
+                "_type": "span",
+                "_key": "b160",
+                "text": "If you have five years' experience in anything and two hours a month, we would love to hear from you.",
+                "marks": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "home",
+      "title": "Home",
+      "menuColor": "dark",
+      "sections": [
+        "hero-sticker-board",
+        "ticker-tape",
+        "stats-bubbles",
+        {
+          "id": "features-tilt-cards",
+          "content": {
+            "anchor": {
+              "_type": "slug",
+              "current": "programs"
+            }
+          }
+        },
+        {
+          "id": "testimonials-story",
+          "content": {
+            "story": {
+              "_type": "reference",
+              "_ref": "testimonial-amara"
+            },
+            "body": "She joined a Tuesday night workshop to learn one tool. Eighteen months later she leads the research team that hired her."
+          }
+        },
+        {
+          "id": "logos-row",
+          "content": {
+            "heading": "Our partners hire our alumni (a lot)",
+            "brands": [
+              {
+                "_type": "brandLogo",
+                "name": "Ledgerly"
+              },
+              {
+                "_type": "brandLogo",
+                "name": "Fieldnote"
+              },
+              {
+                "_type": "brandLogo",
+                "name": "Brightloom"
+              },
+              {
+                "_type": "brandLogo",
+                "name": "Kinship Bank"
+              },
+              {
+                "_type": "brandLogo",
+                "name": "Northpaw"
+              },
+              {
+                "_type": "brandLogo",
+                "name": "Oaktide"
+              }
+            ]
+          }
+        },
+        {
+          "id": "events-tickets",
+          "content": {
+            "events": [
+              {
+                "_type": "event",
+                "title": "Ask for the raise: a negotiation night",
+                "date": "2027-02-11",
+                "time": "6:30 to 8:30 pm",
+                "location": "Leeds, The Corn Exchange",
+                "format": "in-person",
+                "price": "Free",
+                "buttonLabel": "Grab a seat",
+                "link": {
+                  "_type": "link",
+                  "kind": "url",
+                  "url": "/contact"
+                },
+                "tint": "dark"
+              },
+              {
+                "_type": "event",
+                "title": "Spreadsheets for people who hate spreadsheets",
+                "date": "2027-02-18",
+                "time": "12:00 to 1:00 pm",
+                "location": "Zoom",
+                "format": "online",
+                "price": "Free",
+                "buttonLabel": "Register",
+                "link": {
+                  "_type": "link",
+                  "kind": "url",
+                  "url": "/contact"
+                },
+                "tint": "alt"
+              },
+              {
+                "_type": "event",
+                "title": "Portfolio clinic with design leads",
+                "date": "2027-03-04",
+                "time": "5:00 to 7:00 pm",
+                "location": "Manchester, Ancoats Works",
+                "format": "in-person",
+                "price": "£8",
+                "buttonLabel": "Book a slot",
+                "link": {
+                  "_type": "link",
+                  "kind": "url",
+                  "url": "/contact"
+                },
+                "tint": "soft"
+              },
+              {
+                "_type": "event",
+                "title": "Founders' breakfast: pitch it in 90 seconds",
+                "date": "2027-03-19",
+                "time": "8:00 to 9:30 am",
+                "location": "Google Meet",
+                "format": "online",
+                "price": "Free",
+                "buttonLabel": "Register",
+                "link": {
+                  "_type": "link",
+                  "kind": "url",
+                  "url": "/contact"
+                },
+                "tint": "accent"
+              }
+            ]
+          }
+        },
+        {
+          "id": "testimonials-stack",
+          "content": {
+            "testimonials": [
+              {
+                "_type": "reference",
+                "_ref": "testimonial-amara"
+              },
+              {
+                "_type": "reference",
+                "_ref": "testimonial-mei"
+              },
+              {
+                "_type": "reference",
+                "_ref": "testimonial-lucia"
+              },
+              {
+                "_type": "reference",
+                "_ref": "testimonial-grace"
+              }
+            ]
+          }
+        },
+        {
+          "id": "blog-carousel",
+          "content": {
+            "heading": "From the journal",
+            "posts": [
+              {
+                "_type": "reference",
+                "_ref": "post-ask-for-the-raise"
+              },
+              {
+                "_type": "reference",
+                "_ref": "post-what-hiring-managers-want"
+              },
+              {
+                "_type": "reference",
+                "_ref": "post-spring-cohort"
+              },
+              {
+                "_type": "reference",
+                "_ref": "post-money-check-in"
+              }
+            ],
+            "viewAll": {
+              "_type": "cta",
+              "label": "Read the journal",
+              "style": "secondary",
+              "link": {
+                "_type": "link",
+                "kind": "url",
+                "url": "/blog"
+              }
+            }
+          }
+        },
+        "cta-confetti"
+      ]
+    },
+    {
+      "id": "about",
+      "title": "About",
+      "slug": "about",
+      "menuColor": "dark",
+      "sections": [
+        {
+          "id": "hero-sticker-board",
+          "variant": "compact, no photos"
+        },
+        {
+          "id": "stats-bubbles",
+          "variant": "four, no quote, tinted",
+          "content": {
+            "eyebrow": "Since 2019",
+            "heading": "A group chat",
+            "headingAccent": "that got out of hand.",
+            "body": "What started as three friends swapping job tips is now a community in twelve cities, run by women for women."
+          }
+        },
+        {
+          "id": "features-tilt-cards",
+          "variant": "four, no pictures"
+        },
+        {
+          "id": "testimonials-story",
+          "variant": "photo right, tinted",
+          "content": {
+            "eyebrow": "A founder's story",
+            "story": {
+              "_type": "reference",
+              "_ref": "testimonial-mei"
+            },
+            "body": "Mei joined the Founders Fellowship with a sketchbook and a hunch. Small Batch Studio now has three staff and a waiting list.",
+            "cta": {
+              "_type": "cta",
+              "label": "See the fellowship",
+              "style": "primary",
+              "link": {
+                "_type": "link",
+                "kind": "url",
+                "url": "/works/founders-fellowship"
+              },
+              "showArrow": true
+            }
+          }
+        },
+        {
+          "id": "logos-row",
+          "content": {
+            "heading": "Proudly backed by",
+            "brands": [
+              {
+                "_type": "brandLogo",
+                "name": "Ledgerly"
+              },
+              {
+                "_type": "brandLogo",
+                "name": "Fieldnote"
+              },
+              {
+                "_type": "brandLogo",
+                "name": "Brightloom"
+              },
+              {
+                "_type": "brandLogo",
+                "name": "Kinship Bank"
+              },
+              {
+                "_type": "brandLogo",
+                "name": "Northpaw"
+              },
+              {
+                "_type": "brandLogo",
+                "name": "Oaktide"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cta-confetti",
+          "variant": "dark, no high five",
+          "content": {
+            "eyebrow": "Join in",
+            "heading": "Got two hours a month?\nBe someone's mentor.",
+            "body": "Our mentors are volunteers with five or more years of experience in anything at all. We train you, match you and buy the coffee."
+          }
+        }
+      ]
+    },
+    {
+      "id": "works",
+      "title": "Programs",
+      "slug": "works",
+      "menuColor": "dark",
+      "sections": [
+        {
+          "id": "works-grid",
+          "variant": "three columns, all works, dark",
+          "content": {
+            "tone": "page",
+            "eyebrow": "Programs",
+            "heading": "Pick your next chapter",
+            "works": [
+              {
+                "_type": "reference",
+                "_ref": "work-data-night-school"
+              },
+              {
+                "_type": "reference",
+                "_ref": "work-speak-up-studio"
+              },
+              {
+                "_type": "reference",
+                "_ref": "work-product-placement"
+              },
+              {
+                "_type": "reference",
+                "_ref": "work-build-your-brand"
+              },
+              {
+                "_type": "reference",
+                "_ref": "work-founders-fellowship"
+              },
+              {
+                "_type": "reference",
+                "_ref": "work-returners"
+              }
+            ]
+          }
+        },
+        {
+          "id": "faq-cards",
+          "content": {
+            "eyebrow": "Before you apply",
+            "heading": "Good questions",
+            "items": [
+              {
+                "_type": "faqItem",
+                "question": "Do I need any experience?",
+                "answer": [
+                  {
+                    "_type": "block",
+                    "style": "normal",
+                    "markDefs": [],
+                    "children": [
+                      {
+                        "_type": "span",
+                        "text": "None at all. Every program starts from the beginning, and mentors check in with each person in the first week to make sure nobody is lost.",
+                        "marks": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "_type": "faqItem",
+                "question": "How much does it cost?",
+                "answer": [
+                  {
+                    "_type": "block",
+                    "style": "normal",
+                    "markDefs": [],
+                    "children": [
+                      {
+                        "_type": "span",
+                        "text": "Workshops are free for anyone on a low income and pay-what-you-can for everyone else. Placements and fellowships are paid: we pay you.",
+                        "marks": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "_type": "faqItem",
+                "question": "Can I join if I don't live near a studio?",
+                "answer": [
+                  {
+                    "_type": "block",
+                    "style": "normal",
+                    "markDefs": [],
+                    "children": [
+                      {
+                        "_type": "span",
+                        "text": "Yes. Most workshops run online too, and placements can be remote with partners who allow it.",
+                        "marks": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "_type": "faqItem",
+                "question": "Who can apply?",
+                "answer": [
+                  {
+                    "_type": "block",
+                    "style": "normal",
+                    "markDefs": [],
+                    "children": [
+                      {
+                        "_type": "span",
+                        "text": "Anyone who identifies as a woman, aged 18 and over. We especially welcome women who have been told they're \"not technical\".",
+                        "marks": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "tone": "tinted"
+          }
+        },
+        "cta-confetti"
+      ]
+    },
+    {
+      "id": "events",
+      "title": "Events",
+      "slug": "events",
+      "menuColor": "dark",
+      "sections": [
+        {
+          "id": "events-tickets",
+          "content": {
+            "eyebrow": "Events",
+            "heading": "Everything coming up.",
+            "headingAccent": "Snacks included.",
+            "body": "Free open evenings, skills nights and coffee mornings, in person and online.",
+            "events": [
+              {
+                "_type": "event",
+                "title": "Open evening: meet the crew",
+                "date": "2027-01-21",
+                "time": "6:00 to 8:00 pm",
+                "location": "Leeds, The Corn Exchange",
+                "format": "in-person",
+                "price": "Free",
+                "buttonLabel": "Grab a seat",
+                "link": {
+                  "_type": "link",
+                  "kind": "url",
+                  "url": "/contact"
+                },
+                "tint": "accent"
+              },
+              {
+                "_type": "event",
+                "title": "Ask for the raise: a negotiation night",
+                "date": "2027-02-11",
+                "time": "6:30 to 8:30 pm",
+                "location": "Leeds, The Corn Exchange",
+                "format": "in-person",
+                "price": "Free",
+                "buttonLabel": "Grab a seat",
+                "link": {
+                  "_type": "link",
+                  "kind": "url",
+                  "url": "/contact"
+                },
+                "tint": "dark"
+              },
+              {
+                "_type": "event",
+                "title": "Spreadsheets for people who hate spreadsheets",
+                "date": "2027-02-18",
+                "time": "12:00 to 1:00 pm",
+                "location": "Zoom",
+                "format": "online",
+                "price": "Free",
+                "buttonLabel": "Register",
+                "link": {
+                  "_type": "link",
+                  "kind": "url",
+                  "url": "/contact"
+                },
+                "tint": "alt"
+              },
+              {
+                "_type": "event",
+                "title": "Portfolio clinic with design leads",
+                "date": "2027-03-04",
+                "time": "5:00 to 7:00 pm",
+                "location": "Manchester, Ancoats Works",
+                "format": "in-person",
+                "price": "£8",
+                "buttonLabel": "Book a slot",
+                "link": {
+                  "_type": "link",
+                  "kind": "url",
+                  "url": "/contact"
+                },
+                "tint": "soft"
+              },
+              {
+                "_type": "event",
+                "title": "Founders' breakfast: pitch it in 90 seconds",
+                "date": "2027-03-19",
+                "time": "8:00 to 9:30 am",
+                "location": "Google Meet",
+                "format": "online",
+                "price": "Free",
+                "buttonLabel": "Register",
+                "link": {
+                  "_type": "link",
+                  "kind": "url",
+                  "url": "/contact"
+                },
+                "tint": "accent"
+              },
+              {
+                "_type": "event",
+                "title": "Returners coffee morning",
+                "date": "2027-04-02",
+                "time": "10:00 to 11:30 am",
+                "location": "Manchester, Ancoats Works",
+                "format": "in-person",
+                "price": "Free",
+                "buttonLabel": "Come along",
+                "link": {
+                  "_type": "link",
+                  "kind": "url",
+                  "url": "/contact"
+                },
+                "tint": "dark"
+              }
+            ],
+            "cta": null
+          }
+        },
+        {
+          "id": "cta-confetti",
+          "content": {
+            "eyebrow": "Host with us",
+            "heading": "Got a room and\na good idea?",
+            "body": "We run events with partners all year. Tell us yours and we'll bring the crowd.",
+            "ctas": [
+              {
+                "_type": "cta",
+                "label": "Pitch an event",
+                "style": "light",
+                "link": {
+                  "_type": "link",
+                  "kind": "url",
+                  "url": "/contact"
+                },
+                "showArrow": true
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "blog",
+      "title": "Journal",
+      "slug": "blog",
+      "menuColor": "dark",
+      "sections": [
+        {
+          "id": "blog-cards",
+          "variant": "dark, full details",
+          "content": {
+            "tone": "page",
+            "eyebrow": "The journal",
+            "heading": "Notes from the noisy side",
+            "cta": null,
+            "posts": [
+              {
+                "_type": "reference",
+                "_ref": "post-ask-for-the-raise"
+              },
+              {
+                "_type": "reference",
+                "_ref": "post-what-hiring-managers-want"
+              },
+              {
+                "_type": "reference",
+                "_ref": "post-spring-cohort"
+              },
+              {
+                "_type": "reference",
+                "_ref": "post-money-check-in"
+              },
+              {
+                "_type": "reference",
+                "_ref": "post-returning-after-a-break"
+              },
+              {
+                "_type": "reference",
+                "_ref": "post-meet-the-mentors"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "title": "Contact",
+      "slug": "contact",
+      "menuColor": "dark",
+      "sections": [
+        {
+          "id": "contact-split",
+          "content": {
+            "eyebrow": "Say hello",
+            "heading": "Applying, mentoring or just curious?",
+            "body": "Write to us about programs, partnerships or donations. A real human (usually Nia) answers every message within two working days.",
+            "details": [
+              {
+                "_type": "contactDetail",
+                "label": "Email",
+                "text": "hello@sorella.example",
+                "url": "mailto:hello@sorella.example"
+              },
+              {
+                "_type": "contactDetail",
+                "label": "Phone",
+                "text": "+44 113 496 0123",
+                "url": "tel:+441134960123"
+              },
+              {
+                "_type": "contactDetail",
+                "label": "Leeds studio",
+                "text": "The Corn Exchange\nCall Lane, Leeds"
+              },
+              {
+                "_type": "contactDetail",
+                "label": "Manchester studio",
+                "text": "Ancoats Works\nRedhill Street, Manchester"
+              }
+            ],
+            "messagePlaceholder": "Tell us what you'd like to do: apply, mentor, partner or donate",
+            "submitLabel": "Send it",
+            "successMessage": "Got it! We'll be in touch within two working days."
+          }
+        },
+        {
+          "id": "faq-split",
+          "content": {
+            "heading": "Questions we get a lot",
+            "body": "Can't see yours? Write to hello@sorella.example.",
+            "groups": [
+              {
+                "_type": "faqGroup",
+                "title": "Joining",
+                "items": [
+                  {
+                    "_type": "faqItem",
+                    "question": "Do I need any experience?",
+                    "answer": [
+                      {
+                        "_type": "block",
+                        "style": "normal",
+                        "markDefs": [],
+                        "children": [
+                          {
+                            "_type": "span",
+                            "text": "None at all. Every program starts from the beginning, and mentors check in with each person in the first week to make sure nobody is lost.",
+                            "marks": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "_type": "faqItem",
+                    "question": "How much does it cost?",
+                    "answer": [
+                      {
+                        "_type": "block",
+                        "style": "normal",
+                        "markDefs": [],
+                        "children": [
+                          {
+                            "_type": "span",
+                            "text": "Workshops are free for anyone on a low income and pay-what-you-can for everyone else. Placements and fellowships are paid: we pay you.",
+                            "marks": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "_type": "faqGroup",
+                "title": "Getting involved",
+                "items": [
+                  {
+                    "_type": "faqItem",
+                    "question": "I'd like to mentor. What does it involve?",
+                    "answer": [
+                      {
+                        "_type": "block",
+                        "style": "normal",
+                        "markDefs": [],
+                        "children": [
+                          {
+                            "_type": "span",
+                            "text": "About two hours a month: one call with your mentee and one group session. We train every mentor before they start.",
+                            "marks": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "_type": "faqItem",
+                    "question": "Can my company become a partner?",
+                    "answer": [
+                      {
+                        "_type": "block",
+                        "style": "normal",
+                        "markDefs": [],
+                        "children": [
+                          {
+                            "_type": "span",
+                            "text": "We'd love that. Partners offer paid placements, share salary bands and send staff to teach. Write to us and we'll set up a call.",
+                            "marks": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "_type": "faqItem",
+                    "question": "Do you take donations?",
+                    "answer": [
+                      {
+                        "_type": "block",
+                        "style": "normal",
+                        "markDefs": [],
+                        "children": [
+                          {
+                            "_type": "span",
+                            "text": "Yes, every pound goes into free places and stipends. Use the form on this page and we'll send you the details.",
+                            "marks": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "image": {
+              "_type": "imageWithAlt",
+              "_sanityAsset": "image@https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=1500",
+              "alt": "Friends laughing together"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

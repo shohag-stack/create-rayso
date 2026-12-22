@@ -17,6 +17,17 @@
     0% { transform: translateY(-100%); }
     100% { transform: translateY(350%); }
   }
+
+  /* A waving hand, for little "drag me" hints */
+  --animate-wave: wave 2.4s ease-in-out infinite;
+  @keyframes wave {
+    0%, 60%, 100% { rotate: 0deg; }
+    10% { rotate: 16deg; }
+    20% { rotate: -10deg; }
+    30% { rotate: 14deg; }
+    40% { rotate: -6deg; }
+    50% { rotate: 10deg; }
+  }
 }
 
 @layer base {
